@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "1",
+    "name": "Mount Cameroon",
+    "description": "Africa's highest peak in West Africa with hiking routes and panoramic views.",
+    "category": "Mountain",
+    "lat": 4.2036,
+    "lng": 9.1702,
+    "images": ["https://picsum.photos/800/400?image=100"],
+    "region": "Southwest"
+  },
+  {
+    "id": "2",
+    "name": "Dja Faunal Reserve",
+    "description": "A UNESCO World Heritage site, notable for its biodiversity and intact rainforest.",
+    "category": "Wildlife",
+    "lat": 2.8333,
+    "lng": 14.3333,
+    "images": ["https://picsum.photos/800/400?image=101"],
+    "region": "East"
+  },
+  {
+    "id": "3",
+    "name": "Waza National Park",
+    "description": "One of Cameroon's most accessible parks for wildlife viewing, especially elephants and lions.",
+    "category": "Wildlife",
+    "lat": 11.4697,
+    "lng": 14.4361,
+    "images": ["https://picsum.photos/800/400?image=102"],
+    "region": "Far North"
+  },
+  {
+    "id": "4",
+    "name": "Kribi Beach",
+    "description": "Sandy beaches, clear water and nearby marine attractions; popular coastal getaway.",
+    "category": "Beach",
+    "lat": 2.9440,
+    "lng": 9.9160,
+    "images": ["https://picsum.photos/800/400?image=103"],
+    "region": "South"
+  },
+  {
+    "id": "5",
+    "name": "Limbe Botanic Garden",
+    "description": "Historic botanical gardens located near the coast with diverse plant collections.",
+    "category": "Garden",
+    "lat": 4.0212,
+    "lng": 9.2028,
+    "images": ["https://picsum.photos/800/400?image=104"],
+    "region": "Southwest"
+  },
+  {
+    "id": "6",
+    "name": "Ekom-Nkam Waterfalls",
+    "description": "Picturesque waterfalls surrounded by rainforest; featured in some international films.",
+    "category": "Waterfall",
+    "lat": 4.8360,
+    "lng": 10.0010,
+    "images": ["https://picsum.photos/800/400?image=105"],
+    "region": "Centre"
+  },
+  {
+    "id": "7",
+    "name": "Foumban Royal Palace",
+    "description": "Historic palace and cultural center of the Bamoun kingdom with a rich arts tradition.",
+    "category": "Cultural",
+    "lat": 5.7600,
+    "lng": 10.6500,
+    "images": ["https://picsum.photos/800/400?image=106"],
+    "region": "West"
+  },
+  {
+    "id": "8",
+    "name": "Bandjoun Museum",
+    "description": "Museum showcasing Bamileke art and history in the western highlands.",
+    "category": "Museum",
+    "lat": 5.2000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=107"],
+    "region": "West"
+  },
+  {
+    "id": "9",
+    "name": "Limbe Wildlife Centre",
+    "description": "A rescue and rehabilitation centre for primates and other animals, open to visitors.",
+    "category": "Wildlife",
+    "lat": 4.0181,
+    "lng": 9.2032,
+    "images": ["https://picsum.photos/800/400?image=108"],
+    "region": "Southwest"
+  },
+  {
+    "id": "10",
+    "name": "Lobé Falls",
+    "description": "Unique waterfall that flows directly into the Atlantic Ocean near Kribi.",
+    "category": "Waterfall",
+    "lat": 2.9300,
+    "lng": 9.9240,
+    "images": ["https://picsum.photos/800/400?image=109"],
+    "region": "South"
+  },
+  {
+    "id": "11",
+    "name": "Korup National Park",
+    "description": "Ancient rainforest with high biodiversity and rare species; great for trekking.",
+    "category": "Wildlife",
+    "lat": 5.1500,
+    "lng": 8.8000,
+    "images": ["https://picsum.photos/800/400?image=110"],
+    "region": "Southwest"
+  },
+  {
+    "id": "12",
+    "name": "Nkom-Wum Cultural Centre",
+    "description": "Local cultural hub celebrating traditional music, dance and crafts.",
+    "category": "Cultural",
+    "lat": 6.0000,
+    "lng": 10.5000,
+    "images": ["https://picsum.photos/800/400?image=111"],
+    "region": "Northwest"
+  },
+  {
+    "id": "13",
+    "name": "Bamenda Ring Road",
+    "description": "Scenic highland drives with views of terraced farms and volcanic landscapes.",
+    "category": "Scenic",
+    "lat": 5.9600,
+    "lng": 10.1600,
+    "images": ["https://picsum.photos/800/400?image=112"],
+    "region": "Northwest"
+  },
+  {
+    "id": "14",
+    "name": "Mefou National Park",
+    "description": "A primate sanctuary near Yaoundé focused on conservation and education.",
+    "category": "Wildlife",
+    "lat": 3.7500,
+    "lng": 11.5167,
+    "images": ["https://picsum.photos/800/400?image=113"],
+    "region": "Centre"
+  },
+  {
+    "id": "15",
+    "name": "Tchabal Mbabo",
+    "description": "Volcanic plateau offering rugged hikes and remote highland scenery.",
+    "category": "Mountain",
+    "lat": 7.3000,
+    "lng": 11.0000,
+    "images": ["https://picsum.photos/800/400?image=114"],
+    "region": "Adamawa"
+  },
+  {
+    "id": "16",
+    "name": "Benoue National Park",
+    "description": "Savannah park home to hippos, elephants and diverse birdlife along the Benoue River.",
+    "category": "Wildlife",
+    "lat": 8.2000,
+    "lng": 13.5000,
+    "images": ["https://picsum.photos/800/400?image=115"],
+    "region": "North"
+  },
+  {
+    "id": "17",
+    "name": "Mbam et Djerem National Park",
+    "description": "Large protected area covering forest and savannah habitats with great birdwatching.",
+    "category": "Wildlife",
+    "lat": 5.1667,
+    "lng": 12.0000,
+    "images": ["https://picsum.photos/800/400?image=116"],
+    "region": "Centre"
+  },
+  {
+    "id": "18",
+    "name": "Campo Ma'an National Park",
+    "description": "Coastal rainforest park with rich biodiversity and marine-influenced habitats.",
+    "category": "Wildlife",
+    "lat": 2.1500,
+    "lng": 9.8000,
+    "images": ["https://picsum.photos/800/400?image=117"],
+    "region": "South"
+  },
+  {
+    "id": "19",
+    "name": "Lake Nyos",
+    "description": "Volcanic crater lake known for its tragic limnic eruption in 1986; scenic surroundings.",
+    "category": "Lake",
+    "lat": 6.4212,
+    "lng": 10.3211,
+    "images": ["https://picsum.photos/800/400?image=118"],
+    "region": "West"
+  },
+  {
+    "id": "20",
+    "name": "Bafut Palace",
+    "description": "Traditional palace and cultural site for the Bafut people with rich heritage.",
+    "category": "Cultural",
+    "lat": 6.1333,
+    "lng": 10.1500,
+    "images": ["https://picsum.photos/800/400?image=119"],
+    "region": "Northwest"
+  },
+  {
+    "id": "21",
+    "name": "Foumbot Crafts Market",
+    "description": "Local market where visitors can find traditional crafts and textiles.",
+    "category": "Market",
+    "lat": 5.2200,
+    "lng": 10.6100,
+    "images": ["https://picsum.photos/800/400?image=120"],
+    "region": "West"
+  },
+  {
+    "id": "22",
+    "name": "Mundemba",
+    "description": "Gateway town to Korup National Park with nearby rainforest excursions.",
+    "category": "Town",
+    "lat": 4.7000,
+    "lng": 8.9000,
+    "images": ["https://picsum.photos/800/400?image=121"],
+    "region": "Southwest"
+  },
+  {
+    "id": "23",
+    "name": "Nkongsamba Market",
+    "description": "Vibrant mountain market hub for traders and visitors exploring the western highlands.",
+    "category": "Market",
+    "lat": 4.9500,
+    "lng": 9.9500,
+    "images": ["https://picsum.photos/800/400?image=122"],
+    "region": "Littoral"
+  },
+  {
+    "id": "24",
+    "name": "Takamanda National Park",
+    "description": "Important area for chimpanzees and other endangered species in southwestern Cameroon.",
+    "category": "Wildlife",
+    "lat": 5.3000,
+    "lng": 9.7000,
+    "images": ["https://picsum.photos/800/400?image=123"],
+    "region": "Southwest"
+  },
+  {
+    "id": "25",
+    "name": "Painted Churches of Foumban",
+    "description": "Historic churches and religious art reflecting local traditions.",
+    "category": "Cultural",
+    "lat": 5.7600,
+    "lng": 10.6500,
+    "images": ["https://picsum.photos/800/400?image=124"],
+    "region": "West"
+  },
+  {
+    "id": "26",
+    "name": "Mbouda Scenic Views",
+    "description": "Rolling hills and panoramic viewpoints of the western plateau.",
+    "category": "Scenic",
+    "lat": 5.2300,
+    "lng": 10.2500,
+    "images": ["https://picsum.photos/800/400?image=125"],
+    "region": "West"
+  },
+  {
+    "id": "27",
+    "name": "Ngaoundéré Market and Plateau",
+    "description": "Regional hub with markets and nearby volcanic plateau landscapes.",
+    "category": "Town",
+    "lat": 7.3300,
+    "lng": 13.5800,
+    "images": ["https://picsum.photos/800/400?image=126"],
+    "region": "Adamawa"
+  },
+  {
+    "id": "28",
+    "name": "Kola Valley",
+    "description": "Lush valley with agricultural landscapes and traditional villages.",
+    "category": "Scenic",
+    "lat": 6.0000,
+    "lng": 11.0000,
+    "images": ["https://picsum.photos/800/400?image=127"],
+    "region": "Centre"
+  },
+  {
+    "id": "29",
+    "name": "Jaunde (Yaoundé) Art Galleries",
+    "description": "Contemporary art spaces and cultural centers in the capital region.",
+    "category": "Museum",
+    "lat": 3.8667,
+    "lng": 11.5167,
+    "images": ["https://picsum.photos/800/400?image=128"],
+    "region": "Centre"
+  },
+  {
+    "id": "30",
+    "name": "Foumban Crafts Village",
+    "description": "Centre for traditional crafts, pottery and textile arts of the Bamoun people.",
+    "category": "Cultural",
+    "lat": 5.7600,
+    "lng": 10.6500,
+    "images": ["https://picsum.photos/800/400?image=129"],
+    "region": "West"
+  },
+  {
+    "id": "31",
+    "name": "Mbanga Plantation Views",
+    "description": "Scenic plantation landscapes near the coast with local agricultural tours.",
+    "category": "Scenic",
+    "lat": 4.5833,
+    "lng": 9.8833,
+    "images": ["https://picsum.photos/800/400?image=130"],
+    "region": "Littoral"
+  },
+  {
+    "id": "32",
+    "name": "Sale of Traditional Textiles (Bamileke)",
+    "description": "Markets and cooperatives specialising in embroidered textiles and appliqué.",
+    "category": "Market",
+    "lat": 5.2000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=131"],
+    "region": "West"
+  },
+  {
+    "id": "33",
+    "name": "Ngoyla-Mintom Reserve",
+    "description": "Conservation area protecting forest elephants and lowland rainforest.",
+    "category": "Wildlife",
+    "lat": 2.4667,
+    "lng": 14.5833,
+    "images": ["https://picsum.photos/800/400?image=132"],
+    "region": "East"
+  },
+  {
+    "id": "34",
+    "name": "Monoum Crater Lake",
+    "description": "Another volcanic crater lake with a dramatic geological history.",
+    "category": "Lake",
+    "lat": 6.4500,
+    "lng": 10.3500,
+    "images": ["https://picsum.photos/800/400?image=133"],
+    "region": "West"
+  },
+  {
+    "id": "35",
+    "name": "Buea Town and Colonial Architecture",
+    "description": "Historic colonial buildings and access to Mount Cameroon trails.",
+    "category": "Historic",
+    "lat": 4.1526,
+    "lng": 9.2439,
+    "images": ["https://picsum.photos/800/400?image=134"],
+    "region": "Southwest"
+  },
+  {
+    "id": "36",
+    "name": "Malkerns Market (Regional)",
+    "description": "Large regional market offering local food products and handicrafts.",
+    "category": "Market",
+    "lat": 5.0000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=135"],
+    "region": "West"
+  },
+  {
+    "id": "37",
+    "name": "Sangmelima Forest Trails",
+    "description": "Forest trails outside Sangmelima offering birdwatching and nature walks.",
+    "category": "Nature",
+    "lat": 3.3867,
+    "lng": 11.1533,
+    "images": ["https://picsum.photos/800/400?image=136"],
+    "region": "South"
+  },
+  {
+    "id": "38",
+    "name": "Campo Beach and Marine Area",
+    "description": "Coastal beaches with nearby marine habitats and fishing villages.",
+    "category": "Beach",
+    "lat": 2.0000,
+    "lng": 9.7000,
+    "images": ["https://picsum.photos/800/400?image=137"],
+    "region": "South"
+  },
+  {
+    "id": "39",
+    "name": "Mount Oku and Kilum-Ijim Forest",
+    "description": "High-altitude forest and important biodiversity hotspot with endemic species.",
+    "category": "Mountain",
+    "lat": 6.0667,
+    "lng": 10.3333,
+    "images": ["https://picsum.photos/800/400?image=138"],
+    "region": "Northwest"
+  },
+  {
+    "id": "40",
+    "name": "Jakiri Highlands",
+    "description": "Cool highland plateaus popular for trekking and cultural visits.",
+    "category": "Scenic",
+    "lat": 6.1667,
+    "lng": 10.2833,
+    "images": ["https://picsum.photos/800/400?image=139"],
+    "region": "Northwest"
+  },
+  {
+    "id": "41",
+    "name": "Tatai Falls",
+    "description": "A lesser-known waterfall offering quiet natural scenery.",
+    "category": "Waterfall",
+    "lat": 4.5000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=140"],
+    "region": "Centre"
+  },
+  {
+    "id": "42",
+    "name": "Victoria (Limbe) Botanical Walks",
+    "description": "Coastal botanical trails and nearby volcanic beaches.",
+    "category": "Garden",
+    "lat": 4.0230,
+    "lng": 9.2030,
+    "images": ["https://picsum.photos/800/400?image=141"],
+    "region": "Southwest"
+  },
+  {
+    "id": "43",
+    "name": "Faro National Park",
+    "description": "Remote park in the north with savannah and wildlife viewing opportunities.",
+    "category": "Wildlife",
+    "lat": 9.0000,
+    "lng": 14.5000,
+    "images": ["https://picsum.photos/800/400?image=142"],
+    "region": "Extreme North"
+  },
+  {
+    "id": "44",
+    "name": "Mora and Mandara Mountains",
+    "description": "Rugged northern mountains with unique cultural landscapes and views.",
+    "category": "Scenic",
+    "lat": 10.7000,
+    "lng": 13.9000,
+    "images": ["https://picsum.photos/800/400?image=143"],
+    "region": "Far North"
+  },
+  {
+    "id": "45",
+    "name": "Mbéré Gorge",
+    "description": "Dramatic gorge landscapes ideal for adventurous visitors and photography.",
+    "category": "Scenic",
+    "lat": 6.5000,
+    "lng": 13.5000,
+    "images": ["https://picsum.photos/800/400?image=144"],
+    "region": "Adamawa"
+  },
+  {
+    "id": "46",
+    "name": "Polle (Polle Mountains)",
+    "description": "Area of forested hills and traditional communities with hiking paths.",
+    "category": "Mountain",
+    "lat": 7.0000,
+    "lng": 12.5000,
+    "images": ["https://picsum.photos/800/400?image=145"],
+    "region": "Adamawa"
+  },
+  {
+    "id": "47",
+    "name": "Ebam Waterfalls",
+    "description": "Small waterfall hidden in forest regions, popular with local day-trippers.",
+    "category": "Waterfall",
+    "lat": 4.9000,
+    "lng": 10.1000,
+    "images": ["https://picsum.photos/800/400?image=146"],
+    "region": "West"
+  },
+  {
+    "id": "48",
+    "name": "Garoua Dams and River Views",
+    "description": "River landscapes in the northern region with fishing and boat rides.",
+    "category": "Scenic",
+    "lat": 9.3000,
+    "lng": 13.4000,
+    "images": ["https://picsum.photos/800/400?image=147"],
+    "region": "North"
+  },
+  {
+    "id": "49",
+    "name": "Bali Nyonga Cultural Sites",
+    "description": "Traditional Bamenda kingdom sites with strong cultural identity.",
+    "category": "Cultural",
+    "lat": 6.0167,
+    "lng": 10.1333,
+    "images": ["https://picsum.photos/800/400?image=148"],
+    "region": "Northwest"
+  },
+  {
+    "id": "50",
+    "name": "Mokolo Market and Hills",
+    "description": "Market town with access to surrounding scenic hills and cultural markets.",
+    "category": "Market",
+    "lat": 10.1667,
+    "lng": 13.9167,
+    "images": ["https://picsum.photos/800/400?image=149"],
+    "region": "Far North"
+  },
+  {
+    "id": "51",
+    "name": "Dschang Museum and Cultural Centre",
+    "description": "Local museum showcasing highland traditions, crafts and history.",
+    "category": "Museum",
+    "lat": 5.4500,
+    "lng": 10.0500,
+    "images": ["https://picsum.photos/800/400?image=150"],
+    "region": "West"
+  },
+  {
+    "id": "52",
+    "name": "Bamboutos Mountains",
+    "description": "Volcanic highlands offering cool climate and scenic hiking routes.",
+    "category": "Mountain",
+    "lat": 5.1000,
+    "lng": 10.2000,
+    "images": ["https://picsum.photos/800/400?image=151"],
+    "region": "West"
+  },
+  {
+    "id": "53",
+    "name": "Ngoyla Forest Trails",
+    "description": "Remote forest trails with guided tours focusing on conservation.",
+    "category": "Nature",
+    "lat": 2.5000,
+    "lng": 14.6000,
+    "images": ["https://picsum.photos/800/400?image=152"],
+    "region": "East"
+  },
+  {
+    "id": "54",
+    "name": "Mbock (Coastal Fishing Villages)",
+    "description": "Traditional fishing villages offering cultural visits and seafood cuisine.",
+    "category": "Cultural",
+    "lat": 4.6500,
+    "lng": 9.4500,
+    "images": ["https://picsum.photos/800/400?image=153"],
+    "region": "Littoral"
+  },
+  {
+    "id": "55",
+    "name": "Tokombere Market",
+    "description": "Crossroads market for northern trade and cultural exchange.",
+    "category": "Market",
+    "lat": 11.2000,
+    "lng": 14.3000,
+    "images": ["https://picsum.photos/800/400?image=154"],
+    "region": "Far North"
+  },
+  {
+    "id": "56",
+    "name": "Mefou Park Trails",
+    "description": "Educational trails and primate viewing near the capital.",
+    "category": "Wildlife",
+    "lat": 3.7500,
+    "lng": 11.5167,
+    "images": ["https://picsum.photos/800/400?image=155"],
+    "region": "Centre"
+  },
+  {
+    "id": "57",
+    "name": "Sangha River Fishing Community",
+    "description": "Riverine communities where visitors can experience local fishing traditions.",
+    "category": "Cultural",
+    "lat": 2.2000,
+    "lng": 16.0000,
+    "images": ["https://picsum.photos/800/400?image=156"],
+    "region": "East"
+  },
+  {
+    "id": "58",
+    "name": "Pygmy Cultural Tours",
+    "description": "Ethnographic visits and cultural experiences working with local communities.",
+    "category": "Cultural",
+    "lat": 3.0000,
+    "lng": 13.0000,
+    "images": ["https://picsum.photos/800/400?image=157"],
+    "region": "Centre"
+  },
+  {
+    "id": "59",
+    "name": "Sangmelima Museum",
+    "description": "Local historical exhibits and traditional artifacts of the southern regions.",
+    "category": "Museum",
+    "lat": 3.3867,
+    "lng": 11.1533,
+    "images": ["https://picsum.photos/800/400?image=158"],
+    "region": "South"
+  },
+  {
+    "id": "60",
+    "name": "Kumbo Town and Rock Formations",
+    "description": "Town set among interesting rock formations and traditional architecture.",
+    "category": "Scenic",
+    "lat": 6.1667,
+    "lng": 10.4000,
+    "images": ["https://picsum.photos/800/400?image=159"],
+    "region": "Northwest"
+  },
+  {
+    "id": "61",
+    "name": "Yagoua Market",
+    "description": "Regional market for northern produce and cultural crafts.",
+    "category": "Market",
+    "lat": 10.3000,
+    "lng": 14.3000,
+    "images": ["https://picsum.photos/800/400?image=160"],
+    "region": "Far North"
+  },
+  {
+    "id": "62",
+    "name": "Mouanko River Delta",
+    "description": "Mangrove and river delta landscapes popular for boat trips.",
+    "category": "Nature",
+    "lat": 3.8500,
+    "lng": 10.0500,
+    "images": ["https://picsum.photos/800/400?image=161"],
+    "region": "Littoral"
+  },
+  {
+    "id": "63",
+    "name": "Tiko Beach",
+    "description": "Coastal stretch with local fishing scenes and beachside relaxation.",
+    "category": "Beach",
+    "lat": 4.0670,
+    "lng": 9.3600,
+    "images": ["https://picsum.photos/800/400?image=162"],
+    "region": "Southwest"
+  },
+  {
+    "id": "64",
+    "name": "Mamfe Cultural Tours",
+    "description": "Cultural exchange visits with local communities and markets.",
+    "category": "Cultural",
+    "lat": 5.6778,
+    "lng": 9.2667,
+    "images": ["https://picsum.photos/800/400?image=163"],
+    "region": "Southwest"
+  },
+  {
+    "id": "65",
+    "name": "Fako Mountain Ranges",
+    "description": "Ranges that include Mount Cameroon and other volcanic features.",
+    "category": "Mountain",
+    "lat": 4.2000,
+    "lng": 9.2000,
+    "images": ["https://picsum.photos/800/400?image=164"],
+    "region": "Southwest"
+  },
+  {
+    "id": "66",
+    "name": "Ebolowa Local Markets",
+    "description": "Southern market town offering regional produce and crafts.",
+    "category": "Market",
+    "lat": 2.9000,
+    "lng": 11.1500,
+    "images": ["https://picsum.photos/800/400?image=165"],
+    "region": "South"
+  },
+  {
+    "id": "67",
+    "name": "Kumba Cultural Events",
+    "description": "Festivals and cultural gatherings drawing visitors to the area.",
+    "category": "Cultural",
+    "lat": 4.6500,
+    "lng": 9.4500,
+    "images": ["https://picsum.photos/800/400?image=166"],
+    "region": "Southwest"
+  },
+  {
+    "id": "68",
+    "name": "Bafia River Tours",
+    "description": "River excursions and rural landscapes outside the central region.",
+    "category": "Nature",
+    "lat": 4.7500,
+    "lng": 11.1500,
+    "images": ["https://picsum.photos/800/400?image=167"],
+    "region": "Centre"
+  },
+  {
+    "id": "69",
+    "name": "Garoua-Boulai Border Village",
+    "description": "Town near the border with unique cultural exchanges and markets.",
+    "category": "Town",
+    "lat": 4.7500,
+    "lng": 14.7400,
+    "images": ["https://picsum.photos/800/400?image=168"],
+    "region": "East"
+  },
+  {
+    "id": "70",
+    "name": "Mount Lefo",
+    "description": "Remote mountain area offering trekking and community homestays.",
+    "category": "Mountain",
+    "lat": 5.0000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=169"],
+    "region": "West"
+  },
+  {
+    "id": "71",
+    "name": "Kalfou Historic District",
+    "description": "Small historic neighbourhoods with colonial-era architecture.",
+    "category": "Historic",
+    "lat": 3.8667,
+    "lng": 11.5167,
+    "images": ["https://picsum.photos/800/400?image=170"],
+    "region": "Centre"
+  },
+  {
+    "id": "72",
+    "name": "Sawa Cultural Evenings",
+    "description": "Evening cultural showcases in coastal communities featuring music and dance.",
+    "category": "Cultural",
+    "lat": 4.0000,
+    "lng": 9.7000,
+    "images": ["https://picsum.photos/800/400?image=171"],
+    "region": "Littoral"
+  },
+  {
+    "id": "73",
+    "name": "Kondengui (City Markets)",
+    "description": "City markets with lively street food and local interactions.",
+    "category": "Market",
+    "lat": 3.8667,
+    "lng": 11.5167,
+    "images": ["https://picsum.photos/800/400?image=172"],
+    "region": "Centre"
+  },
+  {
+    "id": "74",
+    "name": "Mamfé River Scenery",
+    "description": "Riverside views and opportunities for canoe excursions.",
+    "category": "Nature",
+    "lat": 5.6778,
+    "lng": 9.2667,
+    "images": ["https://picsum.photos/800/400?image=173"],
+    "region": "Southwest"
+  },
+  {
+    "id": "75",
+    "name": "Kye-Ossi Border Town",
+    "description": "Cross-border market town with a lively trade scene.",
+    "category": "Town",
+    "lat": 2.4000,
+    "lng": 12.2000,
+    "images": ["https://picsum.photos/800/400?image=174"],
+    "region": "South"
+  },
+  {
+    "id": "76",
+    "name": "Mokolo Plateau",
+    "description": "Plateau region with sweeping views and local cultural itineraries.",
+    "category": "Scenic",
+    "lat": 10.2000,
+    "lng": 13.9000,
+    "images": ["https://picsum.photos/800/400?image=175"],
+    "region": "Far North"
+  },
+  {
+    "id": "77",
+    "name": "Bali Traditional Ceremonies",
+    "description": "Seasonal cultural ceremonies that welcome visitors in certain months.",
+    "category": "Cultural",
+    "lat": 6.0167,
+    "lng": 10.1333,
+    "images": ["https://picsum.photos/800/400?image=176"],
+    "region": "Northwest"
+  },
+  {
+    "id": "78",
+    "name": "Kota Kinabalu (Local Hills)",
+    "description": "Small hill areas near towns offering short hikes and viewpoints.",
+    "category": "Scenic",
+    "lat": 4.5000,
+    "lng": 9.5000,
+    "images": ["https://picsum.photos/800/400?image=177"],
+    "region": "Littoral"
+  },
+  {
+    "id": "79",
+    "name": "Buea Coffee Tours",
+    "description": "Agricultural tours focused on local coffee farms and tasting experiences.",
+    "category": "Agrotourism",
+    "lat": 4.1500,
+    "lng": 9.2500,
+    "images": ["https://picsum.photos/800/400?image=178"],
+    "region": "Southwest"
+  },
+  {
+    "id": "80",
+    "name": "Mboalabong Cultural Trail",
+    "description": "Small-scale cultural trail featuring local storytellers and craft makers.",
+    "category": "Cultural",
+    "lat": 5.5000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=179"],
+    "region": "West"
+  },
+  {
+    "id": "81",
+    "name": "Muanenguba Twin Lakes",
+    "description": "Scenic crater lakes set in a volcanic caldera, great for nature walks.",
+    "category": "Lake",
+    "lat": 5.2000,
+    "lng": 9.8000,
+    "images": ["https://picsum.photos/800/400?image=180"],
+    "region": "West"
+  },
+  {
+    "id": "82",
+    "name": "Meteo Observatory (Mount Regions)",
+    "description": "High-altitude points with spectacular sunrise views over the highlands.",
+    "category": "Scenic",
+    "lat": 5.0000,
+    "lng": 10.0000,
+    "images": ["https://picsum.photos/800/400?image=181"],
+    "region": "West"
+  },
+  {
+    "id": "83",
+    "name": "Kondoa Rock Art (Local Sites)",
+    "description": "Small rock art sites and historic petroglyphs in rural locations.",
+    "category": "Historic",
+    "lat": 6.0000,
+    "lng": 11.0000,
+    "images": ["https://picsum.photos/800/400?image=182"],
+    "region": "Centre"
+  },
+  {
+    "id": "84",
+    "name": "Lingua Cultural Centre",
+    "description": "Community cultural centre offering language and music workshops.",
+    "category": "Cultural",
+    "lat": 4.5000,
+    "lng": 9.5000,
+    "images": ["https://picsum.photos/800/400?image=183"],
+    "region": "Littoral"
+  },
+  {
+    "id": "85",
+    "name": "Kumba River Walks",
+    "description": "Gentle riverside walks and small boat trips near Kumba.",
+    "category": "Nature",
+    "lat": 4.6500,
+    "lng": 9.4500,
+    "images": ["https://picsum.photos/800/400?image=184"],
+    "region": "Southwest"
+  },
+  {
+    "id": "86",
+    "name": "N'Gaoundere Cultural Festivals",
+    "description": "Regional festivals with music, dance and local cuisine celebrations.",
+    "category": "Cultural",
+    "lat": 7.3300,
+    "lng": 13.5800,
+    "images": ["https://picsum.photos/800/400?image=185"],
+    "region": "Adamawa"
+  },
+  {
+    "id": "87",
+    "name": "Bitam Hill Lookouts",
+    "description": "Scenic lookout points on rolling hills ideal for photography.",
+    "category": "Scenic",
+    "lat": 4.5000,
+    "lng": 9.2000,
+    "images": ["https://picsum.photos/800/400?image=186"],
+    "region": "Littoral"
+  },
+  {
+    "id": "88",
+    "name": "Tiko Fresh Fish Market",
+    "description": "Early morning fish market with fresh catches from coastal waters.",
+    "category": "Market",
+    "lat": 4.0670,
+    "lng": 9.3600,
+    "images": ["https://picsum.photos/800/400?image=187"],
+    "region": "Southwest"
+  },
+  {
+    "id": "89",
+    "name": "Nkambe Plateau",
+    "description": "High plateau region with cool climate and scenic rural scenery.",
+    "category": "Scenic",
+    "lat": 6.5167,
+    "lng": 10.0833,
+    "images": ["https://picsum.photos/800/400?image=188"],
+    "region": "Northwest"
+  },
+  {
+    "id": "90",
+    "name": "Bamendjou Art and Craft Markets",
+    "description": "Local crafts and artisan markets in the highland communities.",
+    "category": "Market",
+    "lat": 5.2500,
+    "lng": 10.1000,
+    "images": ["https://picsum.photos/800/400?image=189"],
+    "region": "West"
+  },
+  {
+    "id": "91",
+    "name": "Yaoundé Central Park",
+    "description": "Urban green space in the capital for relaxation and public events.",
+    "category": "Park",
+    "lat": 3.8667,
+    "lng": 11.5167,
+    "images": ["https://picsum.photos/800/400?image=190"],
+    "region": "Centre"
+  },
+  {
+    "id": "92",
+    "name": "Nanga-Eboko Canoe Trips",
+    "description": "River excursions and village visits on the central waterways.",
+    "category": "Nature",
+    "lat": 4.7500,
+    "lng": 11.0167,
+    "images": ["https://picsum.photos/800/400?image=191"],
+    "region": "Centre"
+  },
+  {
+    "id": "93",
+    "name": "Sangmelima Rice Fields",
+    "description": "Agricultural landscapes and rural day trips showcasing local farming.",
+    "category": "Agrotourism",
+    "lat": 3.3867,
+    "lng": 11.1533,
+    "images": ["https://picsum.photos/800/400?image=192"],
+    "region": "South"
+  },
+  {
+    "id": "94",
+    "name": "Bamum Royal Museum (Foumban)",
+    "description": "Museum celebrating the Bamum kingdom's royal history and script.",
+    "category": "Museum",
+    "lat": 5.7600,
+    "lng": 10.6500,
+    "images": ["https://picsum.photos/800/400?image=193"],
+    "region": "West"
+  },
+  {
+    "id": "95",
+    "name": "Banyo Plateau Walks",
+    "description": "Quiet highland walks and traditional villages on the plateau.",
+    "category": "Scenic",
+    "lat": 6.6000,
+    "lng": 11.0000,
+    "images": ["https://picsum.photos/800/400?image=194"],
+    "region": "Adamawa"
+  },
+  {
+    "id": "96",
+    "name": "Kribi Lighthouse",
+    "description": "Historic lighthouse and coastal viewpoints near the Kribi shoreline.",
+    "category": "Historic",
+    "lat": 3.0000,
+    "lng": 9.9500,
+    "images": ["https://picsum.photos/800/400?image=195"],
+    "region": "South"
+  },
+  {
+    "id": "97",
+    "name": "Munyake Cultural Village",
+    "description": "Small community-run cultural village offering homestays and local cuisine.",
+    "category": "Cultural",
+    "lat": 5.2000,
+    "lng": 10.2000,
+    "images": ["https://picsum.photos/800/400?image=196"],
+    "region": "West"
+  },
+  {
+    "id": "98",
+    "name": "Pointe-Noire Coastal Walks",
+    "description": "Scenic coastal walks with small beach coves and fishing communities.",
+    "category": "Beach",
+    "lat": 3.8000,
+    "lng": 9.9000,
+    "images": ["https://picsum.photos/800/400?image=197"],
+    "region": "Littoral"
+  },
+  {
+    "id": "99",
+    "name": "Bambalang Heritage Site",
+    "description": "Heritage sites and oral history centers preserving local traditions.",
+    "category": "Cultural",
+    "lat": 6.2500,
+    "lng": 10.1500,
+    "images": ["https://picsum.photos/800/400?image=198"],
+    "region": "Northwest"
+  },
+  {
+    "id": "100",
+    "name": "Sunset Point (Various Coastal Spots)",
+    "description": "Recommended coastal vantage points across Cameroon for dramatic sunsets.",
+    "category": "Scenic",
+    "lat": 4.0000,
+    "lng": 9.5000,
+    "images": ["https://picsum.photos/800/400?image=199"],
+    "region": "Coastal"
+  }
+]
